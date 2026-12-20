@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Tech Innovators Club - IT Department, Borg El Arab Technological University">
+  <title>Home - Tech Innovators Club</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="home">
+  <!-- Header and navigation are injected by js/main.js -->
+  <div id="site-header"></div>
+
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container">
+        <h1>Build, learn and ship with fellow IT students</h1>
+        <p>Tech Innovators Club is the student community of the IT Department at Borg El Arab Technological University. Join workshops, hackathons and real projects.</p>
+        <div class="hero-actions">
+          <a class="btn btn-amber" href="join-club.html">Join the club</a>
+          <a class="btn btn-outline" href="events.html">Browse events</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quick numbers -->
+    <div class="container stats" aria-label="Club highlights">
+      <div class="stat"><strong>120+</strong>Active members</div>
+      <div class="stat"><strong>25</strong>Events per year</div>
+      <div class="stat"><strong>12</strong>Student projects</div>
+      <div class="stat"><strong>6</strong>Competition awards</div>
+    </div>
+
+    <!-- Highlights -->
+    <section class="section">
+      <div class="container">
+        <h2>What we do</h2>
+        <div class="grid grid-3">
+          <div class="panel"><h3>Workshops</h3><p>Hands-on sessions in web development, Python, Git and design led by mentors.</p></div>
+          <div class="panel"><h3>Competitions</h3><p>Hackathons and coding contests where teams turn ideas into working prototypes.</p></div>
+          <div class="panel"><h3>Real projects</h3><p>Build tools used on campus, with code reviews and teamwork like in industry.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Upcoming events (filled by main.js) -->
+    <section class="section" style="padding-top:0">
+      <div class="container">
+        <div class="section-title"><h2>Next events</h2><a href="events.html">See all events</a></div>
+        <div class="grid grid-3" id="homeEvents"></div>
+      </div>
+    </section>
+
+    <!-- Latest news (filled by main.js) -->
+    <section class="section" style="padding-top:0">
+      <div class="container">
+        <h2>Latest news</h2>
+        <div class="grid grid-3" id="newsList"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer is injected by js/main.js -->
+  <div id="site-footer"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
